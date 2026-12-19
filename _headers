@@ -1,0 +1,4 @@
+/blueprints/*
+  Access-Control-Allow-Origin: *
+/meta.json
+  Access-Control-Allow-Origin: *

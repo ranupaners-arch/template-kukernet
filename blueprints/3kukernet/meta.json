@@ -1,0 +1,17 @@
+{
+  "id": "3kukernet",
+  "name": "3KukerNet",
+  "version": "0.1.1",
+  "description": "A live, isometric 3D view of your KukerNet: projects as buildings, services as racks, deploys rolling in on carts, network traffic as packets. Read-only.",
+  "logo": "3kukernet.svg",
+  "links": {
+    "github": "https://github.com/suleyman/3kukernet",
+    "website": "",
+    "docs": "https://github.com/suleyman/3kukernet#readme"
+  },
+  "tags": [
+    "monitoring",
+    "dashboard",
+    "devops"
+  ]
+}

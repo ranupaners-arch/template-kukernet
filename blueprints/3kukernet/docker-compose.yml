@@ -1,0 +1,10 @@
+services:
+  3kukernet:
+    image: ghcr.io/suleyman/3kukernet:0.1.1
+    restart: unless-stopped
+    environment:
+      - KUKERNET_URL=${KUKERNET_URL}
+      - KUKERNET_API_KEY=${KUKERNET_API_KEY}
+      - BASIC_AUTH=${BASIC_AUTH}
+    extra_hosts:
+      - host.docker.internal:host-gateway
